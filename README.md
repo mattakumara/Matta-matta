@@ -1,0 +1,2 @@
+# Matta-matta
+{   "name": "my-first-bot",   "version": "1.0.0",   "description": "A simple discord bot",   "main": "index.js",   "scripts": {     "start": "node index.js"   },   "dependencies": {     "discord.js": "^14.14.1",     "dotenv": "^16.4.5"   } }
